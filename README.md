@@ -1,2 +1,2 @@
 # Chatty
-Simple Android chat application.
+A simple Android application developed as a student project.
